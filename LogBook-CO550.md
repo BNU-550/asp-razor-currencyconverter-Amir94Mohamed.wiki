@@ -8,12 +8,34 @@ Create a simple Razor Pages script which lets a user enter their name and email 
 
 Make sure that your form can only accept a valid email address, and displays a suitable error message if no name is entered.
 
+Main page
+
+![Screen shot 1 shows main page](https://github.com/BNU-550/asp-razor-currencyconverter-Amir94Mohamed/blob/main/RazorCurrencyConverter/Logbook%20SS's%20wiki/Screenshot%202021-10-20%20at%2012.05.38.png)
+
+Required E-mail
+
+![Screen shot 2 ](https://github.com/BNU-550/asp-razor-currencyconverter-Amir94Mohamed/blob/main/RazorCurrencyConverter/Logbook%20SS's%20wiki/Screenshot%202021-10-20%20at%2012.06.18.png)
+
+Required Name
+
+![Screen shot 3](https://github.com/BNU-550/asp-razor-currencyconverter-Amir94Mohamed/blob/main/RazorCurrencyConverter/Logbook%20SS's%20wiki/Screenshot%202021-10-20%20at%2012.06.26.png)
+
 ### Task 2 (4 marks)
 Implement a simple currency convertor script using Razor Pages. You may hard-code the exchange rate into the script.
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
+Currency Converter Page
 
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+![Currency Converter](https://github.com/BNU-550/asp-razor-currencyconverter-Amir94Mohamed/blob/main/RazorCurrencyConverter/Logbook%20SS's%20wiki/Currency%20Converter.png)
+
+Converted 50£
+
+![CConverter 50£](https://github.com/BNU-550/asp-razor-currencyconverter-Amir94Mohamed/blob/main/RazorCurrencyConverter/Logbook%20SS's%20wiki/CC%2050£.png)
+
+Error For entering a negative value
+
+![Error Negative value](https://github.com/BNU-550/asp-razor-currencyconverter-Amir94Mohamed/blob/main/RazorCurrencyConverter/Logbook%20SS's%20wiki/CC%20error%20neg%20value.png)
+
+
 
 Question 3 (2 markS)
 Explain the difference between client-side code and server-side code.
