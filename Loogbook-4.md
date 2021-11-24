@@ -36,11 +36,18 @@ The ? means that the the value can be nullable
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
 a) Explain the different roles of Models, Views, and Controllers in the MVC paradigm.
+
  Model handles the data logic, View displays the information from the model to the user. Controllers controls the data flow into a model object
+
 b) Where should your business logic predominantly reside (Models, Views, or Controllers)?
+
  The business logic should reside in the Controller
+
 c) Can you use C# code in your Views? (yes/no – and then explain)
+
  Yes we are able to write C# the filetype is .cs.html
+
 d) Explain the MVVM design pattern used by Razor Pages
+
  Model, View, ViewModel - suggests separating the data presentation login from the core business logic 
 
